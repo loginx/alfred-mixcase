@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.2](https://github.com/loginx/alfred-mixcase/compare/v2.0.1...v2.0.2) (2026-12-22)
+
+
+### Build System
+
+* **deps:** bump actions/upload-artifact from 7.0.1 to 7.0.2 ([#20](https://github.com/loginx/alfred-mixcase/issues/20)) ([97a9899](https://github.com/loginx/alfred-mixcase/commit/97a9899634a79f9fabe453936a95b05b470df0fd))
+* **deps:** bump amannn/action-semantic-pull-request from 6.1.1 to 6.1.4 ([#23](https://github.com/loginx/alfred-mixcase/issues/23)) ([8731f9a](https://github.com/loginx/alfred-mixcase/commit/8731f9a3543dead6d043ebd22c5a19a75f495b7a))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([#27](https://github.com/loginx/alfred-mixcase/issues/27)) ([6a9297c](https://github.com/loginx/alfred-mixcase/commit/6a9297ce1016b646e384bf2e0b23dc6403e03178))
+* **deps:** bump serde from 1.0.229 to 1.0.230 ([#24](https://github.com/loginx/alfred-mixcase/issues/24)) ([8dc983d](https://github.com/loginx/alfred-mixcase/commit/8dc983d89b695df1ec3e42f179a602f09cf776a4))
+* **deps:** bump serde_json from 1.0.151 to 1.0.157 ([#25](https://github.com/loginx/alfred-mixcase/issues/25)) ([0adbb7a](https://github.com/loginx/alfred-mixcase/commit/0adbb7af1bf98f9b522ad57e36ca62e1c2daef55))
+
 ## [2.0.1](https://github.com/loginx/alfred-mixcase/compare/v2.0.0...v2.0.1) (2026-10-06)
 
 
